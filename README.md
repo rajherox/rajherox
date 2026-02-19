@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I’m Raj Herox 👋
 
-<!--
-**rajherox/rajherox** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend Developer | Learning Full-Stack Development
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Skills
+HTML • CSS • JavaScript • TypeScript • React • Git • GitHub
+
+---
+
+## 🎯 Current Focus
+- Practicing mini-projects to strengthen my frontend skills  
+- Exploring real-world applications and interactive features  
+
+---
+
+## 💻 Projects
+*Mini-projects in progress—updates coming soon!*
+
+---
+
+## 📬 Contact
+[reach.rajherox@gmail.com](mailto:reach.rajherox@gmail.com)
+
